@@ -1,6 +1,8 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
+import plotly.express as px
+import plotly.graph_objects as go
 
 # ── Page Config ───────────────────────────────────────────────
 st.set_page_config(
@@ -251,9 +253,6 @@ if df is not None:
     # ── Visualisations ─────────────────────────────────────────
     st.divider()
     st.subheader("📈 Step 4: Visualisations")
-
-    import plotly.express as px
-    import plotly.graph_objects as go
 
     tab1, tab2, tab3, tab4 = st.tabs([
         "Salary vs Experience",
