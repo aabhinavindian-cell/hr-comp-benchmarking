@@ -19,3 +19,6 @@ and a defence industry skill matrix.
 1. Clone the repository
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run the app: `streamlit run app.py`
+
+## Live App
+👉 [Launch HR Compensation Benchmarking App](https://hr-comp-benchmarking-4tozkys6gtuj24pwxksznh.streamlit.app/)
